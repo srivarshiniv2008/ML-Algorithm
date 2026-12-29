@@ -1,7 +1,7 @@
-Weight,Colour,Fruit
-100,2,Orange
-110,3,Orange
-120,4,Orange
-140,7,Apple
-150,8,Apple
-160,9,Apple
+Weight(gram),Diameter(cm),Sweetness,Fruit
+150,7,6,Apple
+180,8,5,Apple
+120,6,8,Orange
+130,6.5,9,Orange
+170,7.5,6,Apple
+110,8.5,8,Orange
