@@ -17,7 +17,6 @@ new_day = pd.DataFrame({
     "Weather": [weather],
     "Temperature": [temperature]
 })
-
 new_day = pd.get_dummies(new_day)
 
 new_day = new_day.reindex(columns=X.columns, fill_value=0)
