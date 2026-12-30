@@ -4,7 +4,6 @@ import matplotlib.pyplot as plt
 from sklearn.linear_model import LogisticRegression
 
 df = pd.read_csv('employee.csv')
-
 X = df[['Year of experience']]
 y = df['Resigned']
 
