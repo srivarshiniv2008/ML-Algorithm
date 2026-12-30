@@ -17,7 +17,6 @@ model.fit(X, y)
 new_book = pd.DataFrame([[200, 14]], columns=["Pages", "Chapters"])
 prediction = model.predict(scaler.transform(new_book))
 print("Predicted Genre:", prediction[0])
-
 for genre, group in df.groupby("Genre"):
     plt.scatter(group["Pages"], group["Chapters"], label=genre)
 
