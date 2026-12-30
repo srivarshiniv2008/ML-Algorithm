@@ -1,9 +1,11 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.tree import DecisionTreeClassifier, plot_tree
+
 df = pd.read_csv("rain.csv")
 X = df[["Humidity", "Wind speed"]]
 y = df["Rain"]
+
 model = DecisionTreeClassifier(max_depth=1, random_state=42)
 model.fit(X, y)
 h = float(input("Enter humidity (%): "))
